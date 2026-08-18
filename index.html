@@ -898,6 +898,11 @@ alert('Please select the property type.');
 return;
 }
 
+     if (!document.getElementById('property_address').value.trim()) {
+          alert('Please enter the property address.');
+          return;
+     }
+
 if (!document.getElementById('property_state').value) {
 alert('Please select the property state.');
 return;
