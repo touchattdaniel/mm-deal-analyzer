@@ -125,7 +125,7 @@ color-scheme: dark;
 <div class="header">
 <div class="logo">Maple &amp; Millwood Consultants</div>
 <h1>Apply for Financing</h1>
-<p>Complete this form and we will review your deal and reach out within a few hours. We close in 10 days.</p>
+<p>Complete this form and we will review your deal and reach out within a few hours.</p>
 </div>
 
 <form id="leadForm">
@@ -597,7 +597,7 @@ N/A — I already own the land
 </div>
 
 <div class="submit-section">
-<button type="button" class="submit-btn" id="submitBtn" onclick="submitForm()">Submit My Deal</button>
+<button type="button" class="submit-btn" id="submitBtn" onclick="submitForm()">Explore My Options</button>
 <p class="disclaimer">We typically respond within a few hours during business days. Your information is kept strictly confidential.</p>
 <div class="error-banner" id="errorBanner"></div>
 </div>
@@ -607,7 +607,7 @@ N/A — I already own the land
 <div class="success" id="successMsg">
 <div class="success-icon">&#10003;</div>
 <h2>We have your deal.</h2>
-<p>Someone from Maple &amp; Millwood Consultants will review your submission and reach out within a few hours. We close in 10 days — let us get to work.</p>
+<p>Someone from Maple &amp; Millwood Consultants will review your submission and reach out within a few hours. Let us get to work.</p>
 </div>
 
 </div>
@@ -994,7 +994,7 @@ if (fileInput.files && fileInput.files[0]) {
 const file = fileInput.files[0];
 if (file.size > 5 * 1024 * 1024) {
 btn.disabled = false;
-btn.textContent = 'Submit My Deal';
+btn.textContent = 'Explore My Options';
 showError('That file is larger than 5MB. Please upload a smaller file, or leave it out and email it to us after submitting.');
 return;
 }
@@ -1079,7 +1079,7 @@ document.getElementById('successMsg').style.display = 'block';
 document.getElementById('successMsg').scrollIntoView({ behavior: 'smooth' });
 } catch (e) {
 btn.disabled = false;
-btn.textContent = 'Submit My Deal';
+btn.textContent = 'Explore My Options';
 showError('Something went wrong submitting your deal — please try again in a moment. If it keeps happening, email us directly at daniel@mapleandmillwood.com and we will get your deal started right away.');
 }
 }
